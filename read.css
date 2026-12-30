@@ -1,0 +1,8 @@
+/* Posts and comments you read: each line takes its own direction. */
+html[data-satr-read] :is(.update-components-text, .feed-shared-inline-show-more-text, .comments-comment-item__main-content, .feed-shared-text, [data-testid="expandable-text-box"]) {
+  unicode-bidi: plaintext !important;
+  text-align: start !important;
+}
+html[data-satr-read] :is(.update-components-text, .feed-shared-inline-show-more-text, .comments-comment-item__main-content, .feed-shared-text, [data-testid="expandable-text-box"]) span[dir] {
+  unicode-bidi: normal !important;
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Satr</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <label class="head" for="draft">Write or paste your text</label>
+  <textarea id="draft" dir="auto" rows="5" spellcheck="false" placeholder="اكتب هنا، or write here"></textarea>
+
+  <div class="head" id="pv">What readers will see</div>
+  <div id="preview" dir="ltr" role="region" aria-labelledby="pv" tabindex="0"></div>
+
+  <div class="row">
+    <button id="copy">Copy fixed text</button>
+    <span id="status" role="status"></span>
+  </div>
+
+  <fieldset>
+    <legend>On LinkedIn</legend>
+    <label><input type="checkbox" name="live"> Set line direction while I type</label>
+    <label><input type="checkbox" name="auto"> Fix automatically when I leave the text box</label>
+    <label><input type="checkbox" name="read"> Fix direction in posts I read</label>
+  </fieldset>
+  <script src="core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

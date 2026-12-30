@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Satr: Arabic + English writing for LinkedIn",
+  "short_name": "Satr",
+  "version": "1.0.0",
+  "description": "Fixes mixed RTL and LTR text on LinkedIn: numbered lists, code, punctuation and line direction.",
+  "minimum_chrome_version": "114",
+  "permissions": ["storage"],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Satr" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["core.js", "content.js"],
+      "css": ["read.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
